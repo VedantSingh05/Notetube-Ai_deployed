@@ -38,4 +38,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 =======
 # Notetube-Ai
 Turn any YouTube video into structured study notes, summaries, and action items with timestamps using transcript-first extraction and Gemini models.
->>>>>>> fa5510cc5ca465efe82758c947536061a9b463cb
+
